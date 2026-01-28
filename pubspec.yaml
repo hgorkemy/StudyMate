@@ -1,0 +1,55 @@
+name: studymate
+description: "AI-powered study assistant for students - Akilli Ogrenci Asistani"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # AI & ML
+  google_generative_ai: ^0.4.7
+  # google_mlkit_text_recognition: ^0.14.0  # iOS/Android only - will add later
+
+  # File & PDF
+  file_picker: ^8.1.7
+  pdf: ^3.11.1
+  path_provider: ^2.1.5
+  syncfusion_flutter_pdf: ^32.1.24
+
+  # UI
+  google_fonts: ^6.2.1
+  fl_chart: ^0.70.2
+
+  # Utilities
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  shared_preferences: ^2.3.5
+  flutter_local_notifications: ^18.0.1
+  flutter_dotenv: ^5.2.1
+  go_router: ^14.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
